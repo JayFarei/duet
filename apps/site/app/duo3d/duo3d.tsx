@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import { Activity, ArrowLeftRight, ArrowRight, Columns2, Compass, Ellipsis, Globe, Hand, Keyboard, LayoutGrid, Lock, LockOpen, MessageSquareShare, MessageSquareText, PanelBottom, RotateCcw, RotateCw, Rotate3d, Square, } from "lucide-react";
 import { ONLY_OPEN, Segmented, TOUR, control, fit, group, hardware, rotate, type State, type Turn } from "./reexports";
 import { DUO_APP, channel, type Highlight, type Sync } from "./shared";
@@ -89,6 +89,11 @@ export function Duo3D({ embed = false, src: home = "/skeleton", chrome = true, p
     const screens = `${location.origin}/duo3d/screen?id=${ID}`;
     return `${DUO_APP}?hud=0&deg=0&screens=${encodeURIComponent(screens)}`;
   }, () => "");
+
+  // The device opens in front at the shell's own distance (#282): the shell keeps its orbit camera in localStorage and
+  // restores it on load, but frames the device for the default distance, so a camera once zoomed in would crop the
+  // device on every later visit. Before the shell's page runs: the frame's document loads after this commit.
+  useLayoutEffect(() => { if (url) frontView(); }, [url]);
 
   // The device turns the short way round, so its roll keeps counting past a full turn.
   const hw = hardware(s);
@@ -488,6 +493,16 @@ export function Duo3D({ embed = false, src: home = "/skeleton", chrome = true, p
   );
 }
 
+
+/** Drops the camera from the shell's saved view ("os.view": its hinge, turn and HUD stay), so it starts in front. */
+function frontView() {
+  try {
+    const v = JSON.parse(localStorage.getItem("os.view") ?? "null");
+    if (!v || typeof v !== "object" || !("az" in v || "pol" in v || "dist" in v)) return;
+    delete v.az; delete v.pol; delete v.dist;
+    localStorage.setItem("os.view", JSON.stringify(v));
+  } catch { /* storage blocked, or not JSON: the shell reads nothing either */ }
+}
 
 /** The device never zooms (#279): the 3D page's orbit controls dolly on the wheel and on a trackpad pinch (a wheel
  *  with Control held), so the scene's own window catches both first and stops them reaching its canvas. A plain wheel

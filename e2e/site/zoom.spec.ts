@@ -90,6 +90,33 @@ for (const path of ["/", "/examples/inbox"]) {
   });
 }
 
+// A visitor who zoomed the device before #279 (or pinched it in use) left the 3D shell a close camera in localStorage,
+// which it restores on load: the next visit still opens on the device at its own size, in front (#282).
+test("a camera zoomed on an earlier visit opens at the device's own size", async ({ page, browser }) => {
+  await page.goto("/");
+  const frame = page.locator(FRAME).first();
+  await settle(page, frame);
+  const w0 = await width(page, frame);
+  expect(w0, "the device is drawn").toBeGreaterThan(60);
+
+  const ctx = await browser.newContext({ viewport: page.viewportSize(), reducedMotion: "reduce" });
+  const seen = await ctx.newPage();
+  await seen.addInitScript(() => {
+    if (window === window.top && !sessionStorage.getItem("seeded")) {
+      sessionStorage.setItem("seeded", "1");
+      localStorage.setItem("os.view", JSON.stringify({ az: 0.3, pol: 1.4, dist: 21, spin: true }));
+    }
+  });
+  await seen.goto("/");
+  const f2 = seen.locator(FRAME).first();
+  await settle(seen, f2);
+  const w1 = await width(seen, f2);
+  expect(Math.abs(w1 - w0), `after a zoomed visit ${w1} vs ${w0}`).toBeLessThanOrEqual(3);
+  // Only the camera goes: the shell's other saved settings stay.
+  expect(JSON.parse((await seen.evaluate(() => localStorage.getItem("os.view")))!)).toMatchObject({ spin: true });
+  await ctx.close();
+});
+
 test("a plain wheel over the locked device scrolls the page", async ({ page }) => {
   test.skip((page.viewportSize()?.width ?? 0) < 768, "at 390 the block shows its recorded loop, not the stage");
   await page.goto("/examples/inbox");
