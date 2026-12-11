@@ -1,0 +1,39 @@
+boot-script.js: 8104 bytes
+[split-tab] Safari tab, closed, portrait
+  PASS   [1 sampling gaps over 150ms (max 519ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[split-unfold] unfold into the wide window
+  PASS   [7 samples with no frame painted for over 80ms (rendering held), not judged]
+[split-left] full width -> split view, Safari in the left pane
+  PASS   [6 sampling gaps over 150ms (max 2630ms); 48 samples up to the page's return, not judged; 6 samples with no frame painted for over 80ms (rendering held), not judged; 3 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[split-swap-right] move Safari to the right pane
+  PASS   [5 sampling gaps over 150ms (max 2094ms); 71 samples up to the page's return, not judged; 3 samples with no frame painted for over 80ms (rendering held), not judged; 3 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[split-swap-left] move Safari back to the left pane
+  PASS   [13 sampling gaps over 150ms (max 4073ms); 73 samples up to the page's return, not judged; 33 samples with no frame painted for over 80ms (rendering held), not judged; 2 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[split-left-to-full] left pane -> full width (divider to the right edge)
+  PASS   [4 samples with no frame painted for over 80ms (rendering held), not judged]
+[split-right] full width -> split view, Safari in the right pane
+  PASS   [4 sampling gaps over 150ms (max 3258ms); 44 samples up to the page's return, not judged; 3 samples with no frame painted for over 80ms (rendering held), not judged; 1 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[split-right-to-full] right pane -> full width (divider to the left edge)
+  PASS   [3 samples with no frame painted for over 80ms (rendering held), not judged]
+[splitturn-tab] Safari tab, closed, portrait
+  PASS   [3 sampling gaps over 150ms (max 692ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[splitturn-unfold] unfold into the wide window
+  PASS   [4 samples with no frame painted for over 80ms (rendering held), not judged]
+[splitturn-left] split view, Safari in the left pane
+  PASS   [3 sampling gaps over 150ms (max 2462ms); 36 samples up to the page's return, not judged; 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[splitturn-left-to90] left pane, turn to the tall posture (90): one app full screen
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged]
+[splitturn-left-wide] back to the wide window
+  PASS 
+[splitturn-right] split view, Safari in the right pane
+  PASS   [2 sampling gaps over 150ms (max 4371ms); 41 samples up to the page's return, not judged; 1 samples with no frame painted for over 80ms (rendering held), not judged; 3 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[splitturn-right-to270] right pane, turn to the tall posture (270): one app full screen
+  PASS   [1 sampling gaps over 150ms (max 258ms); 2 samples with no frame painted for over 80ms (rendering held), not judged]
+[splitturn-right-wide] back to the wide window
+  PASS   [9 sampling gaps over 150ms (max 334ms); 21 samples with no frame painted for over 80ms (rendering held), not judged]
+[splitturn-split-fold] split view, Safari in the right pane, before folding
+  PASS   [3 sampling gaps over 150ms (max 4053ms); 43 samples up to the page's return, not judged; 3 samples with no frame painted for over 80ms (rendering held), not judged; 3 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[splitturn-fold] fold from split view to the closed screen
+  PASS   [1 sampling gaps over 150ms (max 160ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+
+18 steps, 0 failed, 0 blocked, report /Users/jayfarei/Development/duet-pr248/tools/e2e/reports/20261031-125144/index.html

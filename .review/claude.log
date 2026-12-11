@@ -1,0 +1,9 @@
+The PR matrix is still running on Duo Lab, and a background watcher will alert me when it finishes. The main baseline runs automatically after it. Only `.review/REVIEW-PR248.md` and `STATUS` are left to write once those results are in, and `STATUS` stays `running` until then.
+
+Both matrices are running again on port 3142, the PR first and then main. I'll write the review when they finish, and `STATUS` stays `running` until then.
+
+The PR run is finished: 166 steps, 10 failed and 4 blocked. That means nothing until I compare it with main, and the main baseline is running now on the same simulator.
+
+The main baseline's first attempt failed because the test runner couldn't launch (Mach error -308), and the PR's runner was still shutting down at that point. I stopped that leftover runner, which was my own, and restarted the baseline. It's running now.
+
+Full matrix results: main has 159 pass, 7 fail and 0 blocked, while the PR has 152 pass, 10 fail and 4 blocked. Seven failures are shared. The PR-only ones are 3 off-screen fails and 4 split-view blocks, and they could be flakes or real regressions. To settle that, I'm rerunning those scenarios twice on each branch, alternating PR and main.

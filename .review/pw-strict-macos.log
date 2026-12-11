@@ -1,0 +1,2081 @@
+[WebServer] npm warn Unknown env config "verify-deps-before-run". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Running 66 tests using 2 workers
+
+(node:39802) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:39803) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [webkit] › e2e/layout.spec.ts:58:9 › text stays beside the strip: split-view pane 385x571, left (2.6s)
+  ✓   1 [webkit] › e2e/layout.spec.ts:58:9 › text stays beside the strip: split-view pane 385x571, right (2.6s)
+  ✓   4 [webkit] › e2e/layout.spec.ts:58:9 › text stays beside the strip: open, portrait 951x543, left (5.1s)
+  ✓   3 [webkit] › e2e/layout.spec.ts:58:9 › text stays beside the strip: open, portrait 951x543, right (5.2s)
+  ✓   6 [webkit] › e2e/layout.spec.ts:58:9 › text stays beside the strip: closed, landscape 594x368, left (2.7s)
+  ✓   5 [webkit] › e2e/layout.spec.ts:58:9 › text stays beside the strip: closed, landscape 594x368, right (3.4s)
+  ✓   8 [webkit] › e2e/layout.spec.ts:91:5 › a page in an iframe never claims Safari's column (4.2s)
+  ✓   7 [webkit] › e2e/layout.spec.ts:69:5 › dragging a control across the middle moves the strip, and the side is remembered (9.6s)
+  -  10 [webkit] › e2e/layout.spec.ts:118:5 › home page consumer smoke (Chromium media backend)
+  ✓   9 [webkit] › e2e/layout.spec.ts:100:5 › a reading column centres on the whole window, not the space beside the strip (7.5s)
+  ✓  11 [webkit] › e2e/panes.spec.ts:22:5 › narrow shows one pane and back steps along the path (5.6s)
+  ✓  12 [webkit] › e2e/panes.spec.ts:34:5 › wide shows the focused pane beside the one before it (5.3s)
+  ✓  13 [webkit] › e2e/panes.spec.ts:45:5 › a draft survives folding and unfolding (4.9s)
+  ✓  14 [webkit] › e2e/panes.spec.ts:58:5 › the pane bar's full-screen toggle gives the focused pane the window, and back leaves it first (4.8s)
+  ✘  15 [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-portrait (2.6s)
+  ✘  16 [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-left (1.4s)
+(node:40712) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:40729) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  17 [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-right (3.0s)
+(node:40831) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  18 [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded (3.8s)
+(node:40877) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  19 [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-left (5.7s)
+(node:41117) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  20 [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-right (5.6s)
+(node:41230) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  21 [webkit] › e2e/quality.spec.ts:15:7 › posture: split-view (3.1s)
+(node:41290) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  22 [webkit] › e2e/quality.spec.ts:15:7 › posture: url-bar-collapsed (3.8s)
+(node:41472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  23 [webkit] › e2e/quality.spec.ts:15:7 › posture: shared-link-banner (2.9s)
+(node:41519) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  24 [webkit] › e2e/quality.spec.ts:15:7 › posture: keyboard (2.5s)
+(node:41621) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  25 [webkit] › e2e/quality.spec.ts:15:7 › posture: home-screen-safe-area (3.7s)
+(node:41676) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  26 [webkit] › e2e/quality.spec.ts:15:7 › posture: phone-fallback (3.0s)
+(node:41727) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  27 [webkit] › e2e/quality.spec.ts:15:7 › posture: desktop-fallback (2.8s)
+  ✓  28 [webkit] › e2e/quality.spec.ts:52:5 › fold/turn/URL-bar/keyboard sequence preserves draft and navigation (1.2s)
+(node:41883) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  29 [webkit] › e2e/quality.spec.ts:64:54 › axe: dark closed, sidebar, and action menus (3.7s)
+(node:41985) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  30 [webkit] › e2e/quality.spec.ts:64:54 › axe: light closed, sidebar, and action menus (4.0s)
+(node:42037) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  31 [webkit] › e2e/quality.spec.ts:77:5 › column document sidebar opens at the current scroll position (1.5s)
+  ✘  32 [webkit] › e2e/quality.spec.ts:94:5 › real-browser menu keyboard contract and review recording (1.3s)
+(node:42122) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  33 [webkit] › e2e/web-duo.spec.ts:4:5 › the fold scrubber opens and closes the web Duo (1.3s)
+(node:42136) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  34 [chromium] › e2e/layout.spec.ts:58:9 › text stays beside the strip: split-view pane 385x571, right (1.3s)
+  ✓  35 [chromium] › e2e/layout.spec.ts:58:9 › text stays beside the strip: split-view pane 385x571, left (1.3s)
+  ✓  36 [chromium] › e2e/layout.spec.ts:58:9 › text stays beside the strip: open, portrait 951x543, right (1.3s)
+  ✓  37 [chromium] › e2e/layout.spec.ts:58:9 › text stays beside the strip: open, portrait 951x543, left (1.5s)
+  ✓  38 [chromium] › e2e/layout.spec.ts:58:9 › text stays beside the strip: closed, landscape 594x368, right (1.2s)
+  ✓  39 [chromium] › e2e/layout.spec.ts:58:9 › text stays beside the strip: closed, landscape 594x368, left (1.3s)
+  ✓  41 [chromium] › e2e/layout.spec.ts:91:5 › a page in an iframe never claims Safari's column (626ms)
+  ✓  40 [chromium] › e2e/layout.spec.ts:69:5 › dragging a control across the middle moves the strip, and the side is remembered (2.3s)
+  ✓  43 [chromium] › e2e/layout.spec.ts:118:5 › home page consumer smoke (Chromium media backend) (1.0s)
+  ✓  42 [chromium] › e2e/layout.spec.ts:100:5 › a reading column centres on the whole window, not the space beside the strip (2.5s)
+  ✓  45 [chromium] › e2e/panes.spec.ts:34:5 › wide shows the focused pane beside the one before it (2.5s)
+  ✓  44 [chromium] › e2e/panes.spec.ts:22:5 › narrow shows one pane and back steps along the path (3.9s)
+  ✓  46 [chromium] › e2e/panes.spec.ts:45:5 › a draft survives folding and unfolding (3.1s)
+  ✓  47 [chromium] › e2e/panes.spec.ts:58:5 › the pane bar's full-screen toggle gives the focused pane the window, and back leaves it first (3.2s)
+  ✘  48 [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-portrait (1.5s)
+(node:42592) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  49 [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-left (609ms)
+(node:42603) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  50 [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-right (644ms)
+(node:42622) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  51 [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded (1.6s)
+(node:42668) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  52 [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-left (1.7s)
+(node:42693) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  54 [chromium] › e2e/quality.spec.ts:15:7 › posture: split-view (797ms)
+  ✘  53 [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-right (2.1s)
+(node:42862) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:42869) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  55 [chromium] › e2e/quality.spec.ts:15:7 › posture: url-bar-collapsed (1.8s)
+  ✘  56 [chromium] › e2e/quality.spec.ts:15:7 › posture: shared-link-banner (1.9s)
+(node:42999) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:43010) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  57 [chromium] › e2e/quality.spec.ts:15:7 › posture: keyboard (785ms)
+(node:43142) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  58 [chromium] › e2e/quality.spec.ts:15:7 › posture: home-screen-safe-area (1.8s)
+(node:43209) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  59 [chromium] › e2e/quality.spec.ts:15:7 › posture: phone-fallback (1.9s)
+(node:43239) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  61 [chromium] › e2e/quality.spec.ts:52:5 › fold/turn/URL-bar/keyboard sequence preserves draft and navigation (959ms)
+  ✘  60 [chromium] › e2e/quality.spec.ts:15:7 › posture: desktop-fallback (2.5s)
+(node:43287) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  62 [chromium] › e2e/quality.spec.ts:64:54 › axe: light closed, sidebar, and action menus (3.4s)
+(node:43461) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  63 [chromium] › e2e/quality.spec.ts:64:54 › axe: dark closed, sidebar, and action menus (3.4s)
+(node:43477) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  65 [chromium] › e2e/quality.spec.ts:94:5 › real-browser menu keyboard contract and review recording (780ms)
+  ✓  64 [chromium] › e2e/quality.spec.ts:77:5 › column document sidebar opens at the current scroll position (1.6s)
+(node:43526) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  66 [chromium] › e2e/web-duo.spec.ts:4:5 › the fold scrubber opens and closes the web Duo (908ms)
+
+
+  1) [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-portrait ────────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      946 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: folded-portrait.png
+
+    Call log:
+      - Expect "toHaveScreenshot(folded-portrait.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 946 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 946 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: folded-portrait (image/png) ─────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/folded-portrait.png
+    Received: .review/pw-results/quality-posture-folded-portrait-webkit/folded-portrait-actual.png
+    Diff:     .review/pw-results/quality-posture-folded-portrait-webkit/folded-portrait-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-portrait-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-portrait-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-folded-portrait-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-portrait-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-folded-portrait-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-left ──────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      735 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: folded-landscape-left.png
+
+    Call log:
+      - Expect "toHaveScreenshot(folded-landscape-left.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 735 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 735 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: folded-landscape-left (image/png) ───────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/folded-landscape-left.png
+    Received: .review/pw-results/quality-posture-folded-landscape-left-webkit/folded-landscape-left-actual.png
+    Diff:     .review/pw-results/quality-posture-folded-landscape-left-webkit/folded-landscape-left-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-left-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-left-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-folded-landscape-left-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-left-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-folded-landscape-left-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-right ─────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      735 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: folded-landscape-right.png
+
+    Call log:
+      - Expect "toHaveScreenshot(folded-landscape-right.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 735 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 735 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: folded-landscape-right (image/png) ──────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/folded-landscape-right.png
+    Received: .review/pw-results/quality-posture-folded-landscape-right-webkit/folded-landscape-right-actual.png
+    Diff:     .review/pw-results/quality-posture-folded-landscape-right-webkit/folded-landscape-right-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-right-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-right-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-folded-landscape-right-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-right-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-folded-landscape-right-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded ───────────────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      1025 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: unfolded.png
+
+    Call log:
+      - Expect "toHaveScreenshot(unfolded.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 1025 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 1025 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: unfolded (image/png) ────────────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/unfolded.png
+    Received: .review/pw-results/quality-posture-unfolded-webkit/unfolded-actual.png
+    Diff:     .review/pw-results/quality-posture-unfolded-webkit/unfolded-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-unfolded-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-unfolded-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-left ─────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      1266 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: unfolded-tall-left.png
+
+    Call log:
+      - Expect "toHaveScreenshot(unfolded-tall-left.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 1266 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 1266 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: unfolded-tall-left (image/png) ──────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/unfolded-tall-left.png
+    Received: .review/pw-results/quality-posture-unfolded-tall-left-webkit/unfolded-tall-left-actual.png
+    Diff:     .review/pw-results/quality-posture-unfolded-tall-left-webkit/unfolded-tall-left-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-left-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-left-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-unfolded-tall-left-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-left-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-unfolded-tall-left-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-right ────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      1266 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: unfolded-tall-right.png
+
+    Call log:
+      - Expect "toHaveScreenshot(unfolded-tall-right.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 1266 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 1266 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: unfolded-tall-right (image/png) ─────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/unfolded-tall-right.png
+    Received: .review/pw-results/quality-posture-unfolded-tall-right-webkit/unfolded-tall-right-actual.png
+    Diff:     .review/pw-results/quality-posture-unfolded-tall-right-webkit/unfolded-tall-right-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-right-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-right-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-unfolded-tall-right-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-right-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-unfolded-tall-right-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [webkit] › e2e/quality.spec.ts:15:7 › posture: split-view ─────────────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      953 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: split-view.png
+
+    Call log:
+      - Expect "toHaveScreenshot(split-view.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 953 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 953 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: split-view (image/png) ──────────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/split-view.png
+    Received: .review/pw-results/quality-posture-split-view-webkit/split-view-actual.png
+    Diff:     .review/pw-results/quality-posture-split-view-webkit/split-view-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-split-view-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-split-view-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-split-view-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-split-view-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-split-view-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [webkit] › e2e/quality.spec.ts:15:7 › posture: url-bar-collapsed ──────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      946 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: url-bar-collapsed.png
+
+    Call log:
+      - Expect "toHaveScreenshot(url-bar-collapsed.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 946 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 946 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: url-bar-collapsed (image/png) ───────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/url-bar-collapsed.png
+    Received: .review/pw-results/quality-posture-url-bar-collapsed-webkit/url-bar-collapsed-actual.png
+    Diff:     .review/pw-results/quality-posture-url-bar-collapsed-webkit/url-bar-collapsed-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-url-bar-collapsed-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-url-bar-collapsed-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-url-bar-collapsed-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-url-bar-collapsed-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-url-bar-collapsed-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [webkit] › e2e/quality.spec.ts:15:7 › posture: shared-link-banner ─────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      946 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: shared-link-banner.png
+
+    Call log:
+      - Expect "toHaveScreenshot(shared-link-banner.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 946 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 946 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: shared-link-banner (image/png) ──────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/shared-link-banner.png
+    Received: .review/pw-results/quality-posture-shared-link-banner-webkit/shared-link-banner-actual.png
+    Diff:     .review/pw-results/quality-posture-shared-link-banner-webkit/shared-link-banner-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-shared-link-banner-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-shared-link-banner-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-shared-link-banner-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-shared-link-banner-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-shared-link-banner-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [webkit] › e2e/quality.spec.ts:15:7 › posture: keyboard ──────────────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      981 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: keyboard.png
+
+    Call log:
+      - Expect "toHaveScreenshot(keyboard.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 981 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 981 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: keyboard (image/png) ────────────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/keyboard.png
+    Received: .review/pw-results/quality-posture-keyboard-webkit/keyboard-actual.png
+    Diff:     .review/pw-results/quality-posture-keyboard-webkit/keyboard-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-keyboard-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-keyboard-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-keyboard-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-keyboard-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-keyboard-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [webkit] › e2e/quality.spec.ts:15:7 › posture: home-screen-safe-area ─────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      968 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: home-screen-safe-area.png
+
+    Call log:
+      - Expect "toHaveScreenshot(home-screen-safe-area.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 968 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 968 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: home-screen-safe-area (image/png) ───────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/home-screen-safe-area.png
+    Received: .review/pw-results/quality-posture-home-screen-safe-area-webkit/home-screen-safe-area-actual.png
+    Diff:     .review/pw-results/quality-posture-home-screen-safe-area-webkit/home-screen-safe-area-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-home-screen-safe-area-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-home-screen-safe-area-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-home-screen-safe-area-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-home-screen-safe-area-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-home-screen-safe-area-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [webkit] › e2e/quality.spec.ts:15:7 › posture: phone-fallback ────────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      1065 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: phone-fallback.png
+
+    Call log:
+      - Expect "toHaveScreenshot(phone-fallback.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 1065 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 1065 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: phone-fallback (image/png) ──────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/phone-fallback.png
+    Received: .review/pw-results/quality-posture-phone-fallback-webkit/phone-fallback-actual.png
+    Diff:     .review/pw-results/quality-posture-phone-fallback-webkit/phone-fallback-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-phone-fallback-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-phone-fallback-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-phone-fallback-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-phone-fallback-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-phone-fallback-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [webkit] › e2e/quality.spec.ts:15:7 › posture: desktop-fallback ──────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      1102 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: desktop-fallback.png
+
+    Call log:
+      - Expect "toHaveScreenshot(desktop-fallback.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 1102 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 1102 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: desktop-fallback (image/png) ────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/desktop-fallback.png
+    Received: .review/pw-results/quality-posture-desktop-fallback-webkit/desktop-fallback-actual.png
+    Diff:     .review/pw-results/quality-posture-desktop-fallback-webkit/desktop-fallback-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-desktop-fallback-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-desktop-fallback-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-desktop-fallback-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-desktop-fallback-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-desktop-fallback-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [webkit] › e2e/quality.spec.ts:64:54 › axe: light closed, sidebar, and action menus ──────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      994 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: light-actions.png
+
+    Call log:
+      - Expect "toHaveScreenshot(light-actions.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 994 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 994 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      71 |     const result = await new AxeBuilder({ page }).include('main').include('.duet').withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+      72 |     expect(result.violations).toEqual([]);
+    > 73 |     if (state === 'actions' || state === 'overflow') await expect(page).toHaveScreenshot(`${scheme}-${state}.png`, { animations: 'disabled' });
+         |                                                                         ^
+      74 |   }
+      75 | });
+      76 |
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:73:73
+
+    attachment #1: light-actions (image/png) ───────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/light-actions.png
+    Received: .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/light-actions-actual.png
+    Diff:     .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/light-actions-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/video-1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/video-2.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/video-3.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [webkit] › e2e/quality.spec.ts:64:54 › axe: dark closed, sidebar, and action menus ───────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      956 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: dark-actions.png
+
+    Call log:
+      - Expect "toHaveScreenshot(dark-actions.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 956 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 956 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      71 |     const result = await new AxeBuilder({ page }).include('main').include('.duet').withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+      72 |     expect(result.violations).toEqual([]);
+    > 73 |     if (state === 'actions' || state === 'overflow') await expect(page).toHaveScreenshot(`${scheme}-${state}.png`, { animations: 'disabled' });
+         |                                                                         ^
+      74 |   }
+      75 | });
+      76 |
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:73:73
+
+    attachment #1: dark-actions (image/png) ────────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/dark-actions.png
+    Received: .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/dark-actions-actual.png
+    Diff:     .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/dark-actions-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/video-2.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/video-3.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/video-1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16) [webkit] › e2e/quality.spec.ts:94:5 › real-browser menu keyboard contract and review recording 
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      978 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: mobile-menu.png
+
+    Call log:
+      - Expect "toHaveScreenshot(mobile-menu.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 978 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 978 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      102 |   await page.keyboard.press('End');
+      103 |   await expect(page.getByRole('button', { name: 'Journey', exact: true })).toBeFocused();
+    > 104 |   await expect(page).toHaveScreenshot('mobile-menu.png', { animations: 'disabled' });
+          |                      ^
+      105 |   await page.screenshot({ path: testInfo.outputPath('mobile.png') });
+      106 |   await page.keyboard.press('Escape');
+      107 |   await expect(menu).toBeFocused();
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:104:22
+
+    attachment #1: mobile-menu (image/png) ─────────────────────────────────────────────────────────
+    Expected: e2e/baselines/webkit/quality.spec.ts/mobile-menu.png
+    Received: .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-webkit/mobile-menu-actual.png
+    Diff:     .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-webkit/mobile-menu-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-webkit/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-webkit/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-webkit/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  17) [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-portrait ─────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2399 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: folded-portrait.png
+
+    Call log:
+      - Expect "toHaveScreenshot(folded-portrait.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2399 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2399 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: folded-portrait (image/png) ─────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/folded-portrait.png
+    Received: .review/pw-results/quality-posture-folded-portrait-chromium/folded-portrait-actual.png
+    Diff:     .review/pw-results/quality-posture-folded-portrait-chromium/folded-portrait-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-portrait-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-portrait-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-folded-portrait-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-portrait-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-folded-portrait-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  18) [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-left ───────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2032 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: folded-landscape-left.png
+
+    Call log:
+      - Expect "toHaveScreenshot(folded-landscape-left.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2032 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2032 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: folded-landscape-left (image/png) ───────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/folded-landscape-left.png
+    Received: .review/pw-results/quality-posture-folded-landscape-left-chromium/folded-landscape-left-actual.png
+    Diff:     .review/pw-results/quality-posture-folded-landscape-left-chromium/folded-landscape-left-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-left-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-left-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-folded-landscape-left-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-left-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-folded-landscape-left-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  19) [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-right ──────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2032 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: folded-landscape-right.png
+
+    Call log:
+      - Expect "toHaveScreenshot(folded-landscape-right.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2032 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2032 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: folded-landscape-right (image/png) ──────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/folded-landscape-right.png
+    Received: .review/pw-results/quality-posture-folded-landscape-right-chromium/folded-landscape-right-actual.png
+    Diff:     .review/pw-results/quality-posture-folded-landscape-right-chromium/folded-landscape-right-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-right-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-right-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-folded-landscape-right-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-folded-landscape-right-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-folded-landscape-right-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  20) [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded ────────────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      3035 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: unfolded.png
+
+    Call log:
+      - Expect "toHaveScreenshot(unfolded.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 3035 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 3035 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: unfolded (image/png) ────────────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/unfolded.png
+    Received: .review/pw-results/quality-posture-unfolded-chromium/unfolded-actual.png
+    Diff:     .review/pw-results/quality-posture-unfolded-chromium/unfolded-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-unfolded-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-unfolded-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  21) [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-left ──────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      3131 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: unfolded-tall-left.png
+
+    Call log:
+      - Expect "toHaveScreenshot(unfolded-tall-left.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 3131 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 3131 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: unfolded-tall-left (image/png) ──────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/unfolded-tall-left.png
+    Received: .review/pw-results/quality-posture-unfolded-tall-left-chromium/unfolded-tall-left-actual.png
+    Diff:     .review/pw-results/quality-posture-unfolded-tall-left-chromium/unfolded-tall-left-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-left-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-left-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-unfolded-tall-left-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-left-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-unfolded-tall-left-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  22) [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-right ─────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      3131 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: unfolded-tall-right.png
+
+    Call log:
+      - Expect "toHaveScreenshot(unfolded-tall-right.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 3131 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 3131 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: unfolded-tall-right (image/png) ─────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/unfolded-tall-right.png
+    Received: .review/pw-results/quality-posture-unfolded-tall-right-chromium/unfolded-tall-right-actual.png
+    Diff:     .review/pw-results/quality-posture-unfolded-tall-right-chromium/unfolded-tall-right-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-right-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-right-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-unfolded-tall-right-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-unfolded-tall-right-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-unfolded-tall-right-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  23) [chromium] › e2e/quality.spec.ts:15:7 › posture: split-view ──────────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2421 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: split-view.png
+
+    Call log:
+      - Expect "toHaveScreenshot(split-view.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2421 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2421 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: split-view (image/png) ──────────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/split-view.png
+    Received: .review/pw-results/quality-posture-split-view-chromium/split-view-actual.png
+    Diff:     .review/pw-results/quality-posture-split-view-chromium/split-view-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-split-view-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-split-view-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-split-view-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-split-view-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-split-view-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  24) [chromium] › e2e/quality.spec.ts:15:7 › posture: url-bar-collapsed ───────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2399 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: url-bar-collapsed.png
+
+    Call log:
+      - Expect "toHaveScreenshot(url-bar-collapsed.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2399 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2399 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: url-bar-collapsed (image/png) ───────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/url-bar-collapsed.png
+    Received: .review/pw-results/quality-posture-url-bar-collapsed-chromium/url-bar-collapsed-actual.png
+    Diff:     .review/pw-results/quality-posture-url-bar-collapsed-chromium/url-bar-collapsed-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-url-bar-collapsed-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-url-bar-collapsed-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-url-bar-collapsed-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-url-bar-collapsed-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-url-bar-collapsed-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  25) [chromium] › e2e/quality.spec.ts:15:7 › posture: shared-link-banner ──────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2399 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: shared-link-banner.png
+
+    Call log:
+      - Expect "toHaveScreenshot(shared-link-banner.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2399 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2399 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: shared-link-banner (image/png) ──────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/shared-link-banner.png
+    Received: .review/pw-results/quality-posture-shared-link-banner-chromium/shared-link-banner-actual.png
+    Diff:     .review/pw-results/quality-posture-shared-link-banner-chromium/shared-link-banner-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-shared-link-banner-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-shared-link-banner-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-shared-link-banner-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-shared-link-banner-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-shared-link-banner-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  26) [chromium] › e2e/quality.spec.ts:15:7 › posture: keyboard ────────────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2845 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: keyboard.png
+
+    Call log:
+      - Expect "toHaveScreenshot(keyboard.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2845 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2845 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: keyboard (image/png) ────────────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/keyboard.png
+    Received: .review/pw-results/quality-posture-keyboard-chromium/keyboard-actual.png
+    Diff:     .review/pw-results/quality-posture-keyboard-chromium/keyboard-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-keyboard-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-keyboard-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-keyboard-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-keyboard-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-keyboard-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  27) [chromium] › e2e/quality.spec.ts:15:7 › posture: home-screen-safe-area ───────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2455 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: home-screen-safe-area.png
+
+    Call log:
+      - Expect "toHaveScreenshot(home-screen-safe-area.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2455 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2455 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: home-screen-safe-area (image/png) ───────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/home-screen-safe-area.png
+    Received: .review/pw-results/quality-posture-home-screen-safe-area-chromium/home-screen-safe-area-actual.png
+    Diff:     .review/pw-results/quality-posture-home-screen-safe-area-chromium/home-screen-safe-area-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-home-screen-safe-area-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-home-screen-safe-area-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-home-screen-safe-area-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-home-screen-safe-area-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-home-screen-safe-area-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  28) [chromium] › e2e/quality.spec.ts:15:7 › posture: phone-fallback ──────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2153 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: phone-fallback.png
+
+    Call log:
+      - Expect "toHaveScreenshot(phone-fallback.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2153 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2153 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: phone-fallback (image/png) ──────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/phone-fallback.png
+    Received: .review/pw-results/quality-posture-phone-fallback-chromium/phone-fallback-actual.png
+    Diff:     .review/pw-results/quality-posture-phone-fallback-chromium/phone-fallback-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-phone-fallback-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-phone-fallback-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-phone-fallback-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-phone-fallback-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-phone-fallback-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  29) [chromium] › e2e/quality.spec.ts:15:7 › posture: desktop-fallback ────────────────────────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2768 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: desktop-fallback.png
+
+    Call log:
+      - Expect "toHaveScreenshot(desktop-fallback.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2768 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2768 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      45 |     await expect(frame.getByRole('textbox', { name: 'Draft' })).toHaveValue('Keep this draft');
+      46 |     if (!posture.s.editing) await expect(frame.locator('.duet-scroller[data-slid]')).toHaveCount(0);
+    > 47 |     await expect(page).toHaveScreenshot(`${posture.name}.png`, { animations: 'disabled' });
+         |                        ^
+      48 |     expect(errors).toEqual([]);
+      49 |   });
+      50 | }
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:47:24
+
+    attachment #1: desktop-fallback (image/png) ────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/desktop-fallback.png
+    Received: .review/pw-results/quality-posture-desktop-fallback-chromium/desktop-fallback-actual.png
+    Diff:     .review/pw-results/quality-posture-desktop-fallback-chromium/desktop-fallback-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-desktop-fallback-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-desktop-fallback-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-posture-desktop-fallback-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-posture-desktop-fallback-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-posture-desktop-fallback-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  30) [chromium] › e2e/quality.spec.ts:64:54 › axe: light closed, sidebar, and action menus ────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2700 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: light-actions.png
+
+    Call log:
+      - Expect "toHaveScreenshot(light-actions.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2700 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2700 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      71 |     const result = await new AxeBuilder({ page }).include('main').include('.duet').withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+      72 |     expect(result.violations).toEqual([]);
+    > 73 |     if (state === 'actions' || state === 'overflow') await expect(page).toHaveScreenshot(`${scheme}-${state}.png`, { animations: 'disabled' });
+         |                                                                         ^
+      74 |   }
+      75 | });
+      76 |
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:73:73
+
+    attachment #1: light-actions (image/png) ───────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/light-actions.png
+    Received: .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/light-actions-actual.png
+    Diff:     .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/light-actions-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/video-1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/video-2.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/video-3.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-axe-light-closed-sidebar-and-action-menus-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  31) [chromium] › e2e/quality.spec.ts:64:54 › axe: dark closed, sidebar, and action menus ─────────
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      2657 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: dark-actions.png
+
+    Call log:
+      - Expect "toHaveScreenshot(dark-actions.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 2657 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 2657 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      71 |     const result = await new AxeBuilder({ page }).include('main').include('.duet').withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+      72 |     expect(result.violations).toEqual([]);
+    > 73 |     if (state === 'actions' || state === 'overflow') await expect(page).toHaveScreenshot(`${scheme}-${state}.png`, { animations: 'disabled' });
+         |                                                                         ^
+      74 |   }
+      75 | });
+      76 |
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:73:73
+
+    attachment #1: dark-actions (image/png) ────────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/dark-actions.png
+    Received: .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/dark-actions-actual.png
+    Diff:     .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/dark-actions-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/video-1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/video-2.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/video-3.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #6: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/error-context.md
+
+    attachment #8: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-axe-dark-closed-sidebar-and-action-menus-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  32) [chromium] › e2e/quality.spec.ts:94:5 › real-browser menu keyboard contract and review recording 
+
+    Error: expect(page).toHaveScreenshot(expected) failed
+
+      1897 pixels (ratio 0.01 of all image pixels) are different.
+
+      Snapshot: mobile-menu.png
+
+    Call log:
+      - Expect "toHaveScreenshot(mobile-menu.png)" with timeout 5000ms
+        - verifying given screenshot expectation
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - 1897 pixels (ratio 0.01 of all image pixels) are different.
+      - waiting 100ms before taking screenshot
+      - taking page screenshot
+        - disabled all CSS animations
+      - waiting for fonts to load...
+      - fonts loaded
+      - captured a stable screenshot
+      - 1897 pixels (ratio 0.01 of all image pixels) are different.
+
+
+      102 |   await page.keyboard.press('End');
+      103 |   await expect(page.getByRole('button', { name: 'Journey', exact: true })).toBeFocused();
+    > 104 |   await expect(page).toHaveScreenshot('mobile-menu.png', { animations: 'disabled' });
+          |                      ^
+      105 |   await page.screenshot({ path: testInfo.outputPath('mobile.png') });
+      106 |   await page.keyboard.press('Escape');
+      107 |   await expect(menu).toBeFocused();
+        at /Users/jayfarei/Development/duet-pr248/e2e/quality.spec.ts:104:22
+
+    attachment #1: mobile-menu (image/png) ─────────────────────────────────────────────────────────
+    Expected: e2e/baselines/chromium/quality.spec.ts/mobile-menu.png
+    Received: .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-chromium/mobile-menu-actual.png
+    Diff:     .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-chromium/mobile-menu-diff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-chromium/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-chromium/trace.zip
+    Usage:
+
+        pnpm exec playwright show-trace .review/pw-results/quality-real-browser-menu--3da62-ntract-and-review-recording-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  32 failed
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-portrait ─────────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-left ───────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-right ──────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded ────────────────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-left ──────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-right ─────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: split-view ──────────────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: url-bar-collapsed ───────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: shared-link-banner ──────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: keyboard ────────────────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: home-screen-safe-area ───────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: phone-fallback ──────────────────────────────────
+    [webkit] › e2e/quality.spec.ts:15:7 › posture: desktop-fallback ────────────────────────────────
+    [webkit] › e2e/quality.spec.ts:64:54 › axe: light closed, sidebar, and action menus ────────────
+    [webkit] › e2e/quality.spec.ts:64:54 › axe: dark closed, sidebar, and action menus ─────────────
+    [webkit] › e2e/quality.spec.ts:94:5 › real-browser menu keyboard contract and review recording ─
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-portrait ───────────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-left ─────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: folded-landscape-right ────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded ──────────────────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-left ────────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: unfolded-tall-right ───────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: split-view ────────────────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: url-bar-collapsed ─────────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: shared-link-banner ────────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: keyboard ──────────────────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: home-screen-safe-area ─────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: phone-fallback ────────────────────────────────
+    [chromium] › e2e/quality.spec.ts:15:7 › posture: desktop-fallback ──────────────────────────────
+    [chromium] › e2e/quality.spec.ts:64:54 › axe: light closed, sidebar, and action menus ──────────
+    [chromium] › e2e/quality.spec.ts:64:54 › axe: dark closed, sidebar, and action menus ───────────
+    [chromium] › e2e/quality.spec.ts:94:5 › real-browser menu keyboard contract and review recording 
+  1 skipped
+  33 passed (1.9m)

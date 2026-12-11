@@ -1,0 +1,338 @@
+boot-script.js: 8104 bytes
+
+[notice] A new release of pip is available: 26.2.1 -> 26.2.2
+[notice] To update, run: /Users/jayfarei/Development/duet-pr248/tools/e2e/.venv/bin/python3.14 -m pip install --upgrade pip
+[tab-0] Safari tab, closed, portrait
+  PASS   [2 sampling gaps over 150ms (max 1563ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[tab-0to90] Safari tab, turn 0 -> 90
+  PASS   [scrollWidth 678 > 594 (column bleed, documented)]
+[tab-90to270] Safari tab, turn 90 -> 270
+  PASS   [scrollWidth 678 > 594 (column bleed, documented)]
+[tab-270to0] Safari tab, turn 270 -> 0
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[tab-0to270] Safari tab, turn 0 -> 270
+  PASS   [scrollWidth 678 > 594 (column bleed, documented)]
+[tab-270to90] Safari tab, turn 270 -> 90
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 678 > 594 (column bleed, documented)]
+[tab-90to0] Safari tab, turn 90 -> 0
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[tab-0to180] Safari tab, turn upside down (180)
+  PASS   [angle stays 0: the page does not adopt upside down; scrollWidth 466 > 382 (column bleed, documented)]
+[tab-180to0] Safari tab, back to portrait
+  PASS   [1 sampling gaps over 150ms (max 161ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[preview-sheet-0] in-app preview (sheet), portrait
+  PASS   [2 sampling gaps over 150ms (max 531ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; 7 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[preview-sheet-0to90] in-app preview (sheet), turn 0 -> 90
+  PASS 
+[preview-sheet-90to270] in-app preview (sheet), turn 90 -> 270
+  PASS   [1 sampling gaps over 150ms (max 228ms); 1 samples with no frame painted for over 80ms (rendering held), not judged]
+[preview-sheet-270to0] in-app preview (sheet), turn 270 -> 0
+  PASS   [scrollWidth 450 > 366 (column bleed, documented)]
+[preview-default-0] in-app preview (default), portrait
+  PASS   [2 sampling gaps over 150ms (max 449ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; 6 samples before hydration; scrollWidth 466 > 382 (column bleed, documented)]
+[preview-default-0to90] in-app preview (default), turn 0 -> 90
+  PASS   [1 sampling gaps over 150ms (max 172ms); 1 samples with no frame painted for over 80ms (rendering held), not judged]
+[preview-default-90to270] in-app preview (default), turn 90 -> 270
+  PASS 
+[preview-default-270to0] in-app preview (default), turn 270 -> 0
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged; right edge guard misses Safari's sample point in 1 of 267 samples: x 56 at mid-height, guard at 386..686, in a 60x603 window (each under 0.5s, mid-change, not judged); scrollWidth 466 > 382 (column bleed, documented)]
+[preview-full-0] in-app preview (full), portrait
+  PASS   [2 sampling gaps over 150ms (max 658ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; 7 samples before hydration; scrollWidth 466 > 382 (column bleed, documented)]
+[preview-full-0to90] in-app preview (full), turn 0 -> 90
+  PASS 
+[preview-full-90to270] in-app preview (full), turn 90 -> 270
+  PASS 
+[preview-full-270to0] in-app preview (full), turn 270 -> 0
+  PASS   [right edge guard misses Safari's sample point in 2 of 274 samples: x 56 at mid-height, guard at 386..686, in a 60x603 window (each under 0.5s, mid-change, not judged); scrollWidth 466 > 382 (column bleed, documented)]
+[webview-0] app web view, closed, upright
+  PASS   [2 sampling gaps over 150ms (max 759ms); 1 samples with no frame painted for over 80ms (rendering held), not judged]
+[webview-on] app web view: Live Activity starts
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged]
+[webview-off] app web view: Live Activity ends
+  PASS 
+[webview-90] app web view, closed, turn to 90
+  PASS 
+[webview-270] app web view, closed, turn to 270
+  PASS 
+[webview-back0] app web view, closed, back upright
+  PASS 
+[webview-open] app web view, unfold wide
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged]
+[webview-open-tall] app web view, unfolded tall
+  PASS   [1 sampling gaps over 150ms (max 292ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; unfolded: no native frames (none found), overlap not checked]
+[webview-fold] app web view, fold back closed upright
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged]
+[xsheet-0] X-style web view sheet, closed, upright
+  PASS   [1 sampling gaps over 150ms (max 215ms)]
+[xsheet-on] X-style web view sheet: Live Activity starts
+  PASS   [1 sampling gaps over 150ms (max 438ms); 1 samples with no frame painted for over 80ms (rendering held), not judged]
+[xsheet-off] X-style web view sheet: Live Activity ends
+  PASS 
+[xsheet-90] X-style web view sheet, closed, turn to 90
+  PASS 
+[xsheet-270] X-style web view sheet, closed, turn to 270
+  PASS 
+[xsheet-back0] X-style web view sheet, closed, back upright
+  PASS 
+[xsheet-open] X-style web view sheet, unfold wide
+  PASS 
+[xsheet-open-tall] X-style web view sheet, unfolded tall
+  PASS   [1 sampling gaps over 150ms (max 201ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; unfolded: no native frames (none found), overlap not checked]
+[xsheet-fold] X-style web view sheet, fold back closed upright
+  PASS 
+[openinsafari-0-preview] in-app preview (sheet) before Open in Safari
+  PASS   [2 sampling gaps over 150ms (max 846ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; 8 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[openinsafari-0-tab] preview at 0 -> Open in Safari -> Safari tab
+  PASS   [2 sampling gaps over 150ms (max 498ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[openinsafari-90-preview] in-app preview (sheet) before Open in Safari
+  PASS   [3 sampling gaps over 150ms (max 627ms); 7 samples with no frame painted for over 80ms (rendering held), not judged; 6 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[openinsafari-90-turn] in-app preview (sheet), turn to 90
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged]
+[openinsafari-90-tab] preview at 90 -> Open in Safari -> Safari tab
+  PASS   [2 sampling gaps over 150ms (max 1136ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 678 > 594 (column bleed, documented)]
+[openinsafari-270-preview] in-app preview (sheet) before Open in Safari
+  PASS   [3 sampling gaps over 150ms (max 903ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; 6 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[openinsafari-270-turn] in-app preview (sheet), turn to 270
+  PASS   [28 sampling gaps over 150ms (max 1010ms); 112 samples with no frame painted for over 80ms (rendering held), not judged]
+[openinsafari-270-tab] preview at 270 -> Open in Safari -> Safari tab
+  PASS   [2 sampling gaps over 150ms (max 1000ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 678 > 594 (column bleed, documented)]
+[fold-closed-0] Safari tab, closed, portrait
+  PASS   [2 sampling gaps over 150ms (max 528ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[fold-unfold] unfold: closed portrait -> open full width
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged]
+[fold-open-tall-90] unfolded, turn to the tall window (669x951)
+  PASS 
+[fold-open-tall-270] unfolded, turn the other way (669x951)
+  PASS   [1 sampling gaps over 150ms (max 237ms); 1 samples with no frame painted for over 80ms (rendering held), not judged]
+[fold-open-wide] unfolded, back to the wide window (951x669)
+  PASS 
+[fold-fold] fold: open -> closed portrait
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[fold-closed-90] closed, turn to 90
+  PASS   [1 sampling gaps over 150ms (max 216ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 678 > 594 (column bleed, documented)]
+[fold-unfold-from-90] unfold from closed 90
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged]
+[fold-fold-to-90] fold back to closed 90 (Safari keeps its top bars, no column)
+  PASS   [1 sampling gaps over 150ms (max 836ms); 8 samples with no frame painted for over 80ms (rendering held), not judged]
+[fold-unfold-from-90b] unfold from closed 90 into the wide window
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged]
+[fold-fold-to-270] fold into closed 270 (Safari keeps its top bars, no column)
+  PASS 
+[fold-270to0] closed 270 after the fold, turn to portrait
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[dark-tab-0] dark appearance: Safari tab, portrait
+  PASS   [1 sampling gaps over 150ms (max 549ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[dark-tab-0to90] dark appearance: Safari tab, turn to 90
+  PASS   [scrollWidth 678 > 594 (column bleed, documented)]
+[dark-preview-0] dark appearance: in-app preview (sheet), portrait
+  PASS   [1 sampling gaps over 150ms (max 685ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; 6 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[pvu-closed] in-app preview (sheet), closed portrait
+  PASS   [2 sampling gaps over 150ms (max 438ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; 7 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[pvu-unfold] unfold with the preview open
+  PASS 
+[pvu-tall] preview unfolded, turn to the tall posture
+  PASS 
+[pvu-wide] preview unfolded, back to the wide posture
+  PASS   [left edge guard misses Safari's sample point in 1 of 280 samples: x 4 at mid-height, guard at -8..8, in a 653x428 window (each under 0.5s, mid-change, not judged); right edge guard misses Safari's sample point in 1 of 280 samples: x 649 at mid-height, guard at 361..661, in a 653x428 window (each under 0.5s, mid-change, not judged)]
+[pvu-fold] fold with the preview open
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged; right edge guard misses Safari's sample point in 2 of 273 samples: x 48 at mid-height, guard at 361..661, in a 52x600 window (each under 0.5s, mid-change, not judged); scrollWidth 450 > 366 (column bleed, documented)]
+[pvu-open-unfolded] in-app preview opened while unfolded
+  PASS   [1 sampling gaps over 150ms (max 566ms); 2 samples with no frame painted for over 80ms (rendering held), not judged]
+[pvu-open-unfolded-fold] fold the preview opened unfolded
+  PASS   [4 samples with no frame painted for over 80ms (rendering held), not judged; right edge guard misses Safari's sample point in 1 of 265 samples: x 362 at mid-height, guard at 643..943, in a 366x600 window (each under 0.5s, mid-change, not judged); scrollWidth 450 > 366 (column bleed, documented)]
+[openinsafari-unfold-preview] in-app preview (sheet), closed portrait
+  PASS   [1 sampling gaps over 150ms (max 449ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; 6 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[openinsafari-unfold-tab] Open in Safari from the outer screen
+  PASS   [2 sampling gaps over 150ms (max 624ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[openinsafari-unfold] then unfold
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged]
+[openinsafari-unfold-split] then split view, left pane
+  PASS   [5 sampling gaps over 150ms (max 1211ms); 35 samples up to the page's return, not judged; 3 samples with no frame painted for over 80ms (rendering held), not judged; 3 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[split-tab] Safari tab, closed, portrait
+  PASS   [1 sampling gaps over 150ms (max 451ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[split-unfold] unfold into the wide window
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged]
+[split-left] full width -> split view, Safari in the left pane
+  BLOCKED state not reached: SpringBoard element 'com.apple.springboardhome.application-shortcut-item.open-in-split' not found
+[split-swap-right] move Safari to the right pane
+  PASS   [7 sampling gaps over 150ms (max 1017ms); 6 samples up to the page's return, not judged; 2 samples with no frame painted for over 80ms (rendering held), not judged; 3 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[split-swap-left] move Safari back to the left pane
+  PASS   [4 sampling gaps over 150ms (max 1209ms); 66 samples up to the page's return, not judged; 2 samples with no frame painted for over 80ms (rendering held), not judged; 4 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[split-left-to-full] left pane -> full width (divider to the right edge)
+  PASS   [1 sampling gaps over 150ms (max 225ms); 3 samples with no frame painted for over 80ms (rendering held), not judged]
+[split-right] full width -> split view, Safari in the right pane
+  PASS   [6 sampling gaps over 150ms (max 1171ms); 36 samples up to the page's return, not judged; 2 samples with no frame painted for over 80ms (rendering held), not judged; 3 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[split-right-to-full] right pane -> full width (divider to the left edge)
+  PASS 
+[splitlive-tab] Safari tab, closed, portrait
+  PASS   [2 sampling gaps over 150ms (max 456ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[splitlive-music] closed: music Live Activity
+  PASS   [1 sampling gaps over 150ms (max 185ms); 62 samples up to the page's return, not judged; 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[splitlive-two] closed: music and timer Live Activities
+  PASS   [5 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[splitlive-unfold] unfold with both running
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged]
+[splitlive-right] Safari in the right pane, both running
+  PASS   [6 sampling gaps over 150ms (max 1422ms); 37 samples up to the page's return, not judged; 1 samples with no frame painted for over 80ms (rendering held), not judged; 3 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[splitturn-tab] Safari tab, closed, portrait
+  PASS   [1 sampling gaps over 150ms (max 505ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[splitturn-unfold] unfold into the wide window
+  PASS   [1 sampling gaps over 150ms (max 215ms); 3 samples with no frame painted for over 80ms (rendering held), not judged]
+[splitturn-left] split view, Safari in the left pane
+  BLOCKED state not reached: SpringBoard element 'com.apple.springboardhome.application-shortcut-item.open-in-split' not found
+[splitturn-left-to90] left pane, turn to the tall posture (90): one app full screen
+  BLOCKED state not reached: split view dropped in the tall posture (90) and the other app took the screen: Safari stopped reporting
+[splitturn-left-wide] back to the wide window
+  BLOCKED the page stayed hidden after the action  [11 sampling gaps over 150ms (max 1004ms); 11 samples up to the page's return, not judged; 1 samples while the page was hidden (backgrounded), not judged]
+[splitturn-right] split view, Safari in the right pane
+  PASS   [8 sampling gaps over 150ms (max 1026ms); 6 samples up to the page's return, not judged; 4 samples with no frame painted for over 80ms (rendering held), not judged; 1 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[splitturn-right-to270] right pane, turn to the tall posture (270): one app full screen
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged]
+[splitturn-right-wide] back to the wide window
+  PASS 
+[splitturn-split-fold] split view, Safari in the right pane, before folding
+  PASS   [7 sampling gaps over 150ms (max 1110ms); 36 samples up to the page's return, not judged; 3 samples with no frame painted for over 80ms (rendering held), not judged; 1 samples of the hidden layout in the first render after the page was shown again, not judged; scrollWidth 553 > 385 (column bleed, documented)]
+[splitturn-fold] fold from split view to the closed screen
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[dyntype-preview-0] largest Dynamic Type: in-app preview (sheet), portrait
+  PASS   [2 sampling gaps over 150ms (max 481ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; 7 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[dyntype-tab-0] largest Dynamic Type: Safari tab, portrait
+  PASS   [3 sampling gaps over 150ms (max 421ms); 3 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[live-tab-open] Safari tab: open, no Live Activity
+  PASS   [2 sampling gaps over 150ms (max 458ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[live-tab-on-0] Safari tab: Live Activity starts at 0
+  PASS   [1 sampling gaps over 150ms (max 230ms); 62 samples up to the page's return, not judged; 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[live-tab-on-0to90] Safari tab with Live Activity: turn 0 -> 90
+  PASS   [scrollWidth 678 > 594 (column bleed, documented)]
+[live-tab-on-90to270] Safari tab with Live Activity: turn 90 -> 270
+  PASS   [1 sampling gaps over 150ms (max 188ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 678 > 594 (column bleed, documented)]
+[live-tab-on-270to0] Safari tab with Live Activity: turn 270 -> 0
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[live-tab-off-0] Safari tab: Live Activity ends at 0
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[live-tab-to90] Safari tab: turn to 90
+  PASS   [scrollWidth 678 > 594 (column bleed, documented)]
+[live-tab-on-90] Safari tab: Live Activity starts at 90
+  FAIL flash: inline/right shown for 3179ms at +1702ms (signals (90, 678, 340, 678, 466, False)); final inline/right, expected column/left  [1 sampling gaps over 150ms (max 276ms); 6 samples with no frame painted for over 80ms (rendering held), not judged]
+[live-tab-off-90] Safari tab: Live Activity ends at 90
+  FAIL final inline/right, expected column/left
+[live-tab-to270] Safari tab: turn to 270
+  FAIL flash: inline/right shown for 7306ms at +4165ms (signals (270, 678, 340, 678, 466, False)); final inline/right, expected column/right
+[live-tab-on-270] Safari tab: Live Activity starts at 270
+  FAIL final inline/right, expected column/right  [3 samples with no frame painted for over 80ms (rendering held), not judged]
+[live-tab-off-270] Safari tab: Live Activity ends at 270
+  FAIL final inline/right, expected column/right
+[live-tab-to0] Safari tab: back to 0
+  PASS   [2 sampling gaps over 150ms (max 239ms); 2 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[live-tab-on-0b] Safari tab: Live Activity starts again
+  PASS   [11 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[live-tab-on-unfold] Safari tab with Live Activity: unfold
+  PASS   [4 samples with no frame painted for over 80ms (rendering held), not judged]
+[live-tab-on-fold] Safari tab with Live Activity: fold
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[live-tab-off-end] Safari tab: Live Activity ends
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[live-sheet-open] preview (sheet): open, no Live Activity
+  PASS   [2 sampling gaps over 150ms (max 478ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; 7 samples before hydration; scrollWidth 450 > 366 (column bleed, documented)]
+[live-sheet-on-0] preview (sheet): Live Activity starts at 0
+  PASS   [scrollWidth 450 > 366 (column bleed, documented)]
+[live-sheet-on-0to90] preview (sheet) with Live Activity: turn 0 -> 90
+  PASS   [2 sampling gaps over 150ms (max 222ms); 1 samples with no frame painted for over 80ms (rendering held), not judged]
+[live-sheet-on-90to270] preview (sheet) with Live Activity: turn 90 -> 270
+  PASS 
+[live-sheet-on-270to0] preview (sheet) with Live Activity: turn 270 -> 0
+  PASS   [scrollWidth 450 > 366 (column bleed, documented)]
+[live-sheet-off-0] preview (sheet): Live Activity ends at 0
+  PASS   [scrollWidth 450 > 366 (column bleed, documented)]
+[live-sheet-to90] preview (sheet): turn to 90
+  PASS 
+[live-sheet-on-90] preview (sheet): Live Activity starts at 90
+  PASS 
+[live-sheet-off-90] preview (sheet): Live Activity ends at 90
+  PASS 
+[live-sheet-to270] preview (sheet): turn to 270
+  PASS 
+[live-sheet-on-270] preview (sheet): Live Activity starts at 270
+  PASS 
+[live-sheet-off-270] preview (sheet): Live Activity ends at 270
+  PASS 
+[live-sheet-to0] preview (sheet): back to 0
+  PASS   [scrollWidth 450 > 366 (column bleed, documented)]
+[live-sheet-on-0b] preview (sheet): Live Activity starts again
+  PASS   [scrollWidth 450 > 366 (column bleed, documented)]
+[live-sheet-on-unfold] preview (sheet) with Live Activity: unfold
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged]
+[live-sheet-on-fold] preview (sheet) with Live Activity: fold
+  PASS   [7 samples with no frame painted for over 80ms (rendering held), not judged; visual viewport height -78, not judged for Safari's bar; right edge guard misses Safari's sample point in 2 of 293 samples: x 48 at mid-height, guard at 361..661, in a 52x600 window (each under 0.5s, mid-change, not judged); scrollWidth 450 > 366 (column bleed, documented)]
+[live-sheet-off-end] preview (sheet): Live Activity ends
+  PASS   [visual viewport height -78, not judged for Safari's bar; scrollWidth 450 > 366 (column bleed, documented)]
+[live-default-open] preview (default): open, no Live Activity
+  PASS   [2 sampling gaps over 150ms (max 485ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; 7 samples before hydration; scrollWidth 466 > 382 (column bleed, documented)]
+[live-default-on-0] preview (default): Live Activity starts at 0
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[live-default-on-0to90] preview (default) with Live Activity: turn 0 -> 90
+  PASS 
+[live-default-on-90to270] preview (default) with Live Activity: turn 90 -> 270
+  PASS 
+[live-default-on-270to0] preview (default) with Live Activity: turn 270 -> 0
+  PASS   [1 sampling gaps over 150ms (max 207ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; right edge guard misses Safari's sample point in 1 of 273 samples: x 56 at mid-height, guard at 386..686, in a 60x603 window (each under 0.5s, mid-change, not judged); scrollWidth 466 > 382 (column bleed, documented)]
+[live-default-off-0] preview (default): Live Activity ends at 0
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[live-default-to90] preview (default): turn to 90
+  PASS 
+[live-default-on-90] preview (default): Live Activity starts at 90
+  PASS 
+[live-default-off-90] preview (default): Live Activity ends at 90
+  PASS 
+[live-default-to270] preview (default): turn to 270
+  PASS 
+[live-default-on-270] preview (default): Live Activity starts at 270
+  PASS 
+[live-default-off-270] preview (default): Live Activity ends at 270
+  PASS 
+[live-default-to0] preview (default): back to 0
+  FAIL off screen before paint in 1 renders, first at +4241ms: more at 499,301 off the 466x678 screen  [1 samples off screen in the render right after a viewport resize, not judged; right edge guard misses Safari's sample point in 2 of 272 samples: x 56 at mid-height, guard at 386..686, in a 60x603 window (each under 0.5s, mid-change, not judged); scrollWidth 466 > 382 (column bleed, documented)]
+[live-default-on-0b] preview (default): Live Activity starts again
+  PASS   [1 sampling gaps over 150ms (max 280ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; scrollWidth 466 > 382 (column bleed, documented)]
+[live-default-on-unfold] preview (default) with Live Activity: unfold
+  FAIL flash: strip/right shown for 7494ms at +4717ms (signals (270, 951, 594, 951, 669, False)); final strip/right, expected inline/right
+[live-default-on-fold] preview (default) with Live Activity: fold
+  PASS   [2 samples with no frame painted for over 80ms (rendering held), not judged; visual viewport height -75, not judged for Safari's bar; right edge guard misses Safari's sample point in 3 of 276 samples: x 56 at mid-height, guard at 659..959, in a 60x603 window (each under 0.5s, mid-change, not judged); scrollWidth 466 > 382 (column bleed, documented)]
+[live-default-off-end] preview (default): Live Activity ends
+  PASS   [visual viewport height -75, not judged for Safari's bar; scrollWidth 466 > 382 (column bleed, documented)]
+[live-full-open] preview (full): open, no Live Activity
+  PASS   [2 sampling gaps over 150ms (max 522ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; 8 samples before hydration; scrollWidth 466 > 382 (column bleed, documented)]
+[live-full-on-0] preview (full): Live Activity starts at 0
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[live-full-on-0to90] preview (full) with Live Activity: turn 0 -> 90
+  PASS 
+[live-full-on-90to270] preview (full) with Live Activity: turn 90 -> 270
+  PASS   [1 sampling gaps over 150ms (max 223ms); 1 samples with no frame painted for over 80ms (rendering held), not judged]
+[live-full-on-270to0] preview (full) with Live Activity: turn 270 -> 0
+  FAIL off screen before paint in 1 renders, first at +4174ms: more at 499,301 off the 466x678 screen  [1 samples with no frame painted for over 80ms (rendering held), not judged; 1 samples off screen in the render right after a viewport resize, not judged; right edge guard misses Safari's sample point in 1 of 277 samples: x 56 at mid-height, guard at 386..686, in a 60x603 window (each under 0.5s, mid-change, not judged); scrollWidth 466 > 382 (column bleed, documented)]
+[live-full-off-0] preview (full): Live Activity ends at 0
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[live-full-to90] preview (full): turn to 90
+  PASS 
+[live-full-on-90] preview (full): Live Activity starts at 90
+  PASS 
+[live-full-off-90] preview (full): Live Activity ends at 90
+  PASS 
+[live-full-to270] preview (full): turn to 270
+  PASS 
+[live-full-on-270] preview (full): Live Activity starts at 270
+  PASS 
+[live-full-off-270] preview (full): Live Activity ends at 270
+  PASS 
+[live-full-to0] preview (full): back to 0
+  FAIL off screen in 1 samples, first at +4268ms: more at 499,301 off the 466x678 screen; off screen before paint in 1 renders, first at +4220ms: more at 499,301 off the 466x678 screen  [1 sampling gaps over 150ms (max 206ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; right edge guard misses Safari's sample point in 1 of 265 samples: x 56 at mid-height, guard at 386..686, in a 60x391 window (each under 0.5s, mid-change, not judged); scrollWidth 466 > 382 (column bleed, documented)]
+[live-full-on-0b] preview (full): Live Activity starts again
+  PASS   [scrollWidth 466 > 382 (column bleed, documented)]
+[live-full-on-unfold] preview (full) with Live Activity: unfold
+  FAIL flash: strip/right shown for 7480ms at +4820ms (signals (270, 951, 594, 951, 669, False)); final strip/right, expected inline/right  [1 samples with no frame painted for over 80ms (rendering held), not judged]
+[live-full-on-fold] preview (full) with Live Activity: fold
+  PASS   [1 samples with no frame painted for over 80ms (rendering held), not judged; visual viewport height -75, not judged for Safari's bar; right edge guard misses Safari's sample point in 3 of 268 samples: x 56 at mid-height, guard at 659..959, in a 60x603 window (each under 0.5s, mid-change, not judged); scrollWidth 466 > 382 (column bleed, documented)]
+[live-full-off-end] preview (full): Live Activity ends
+  PASS   [1 sampling gaps over 150ms (max 272ms); 1 samples with no frame painted for over 80ms (rendering held), not judged; visual viewport height -75, not judged for Safari's bar; scrollWidth 466 > 382 (column bleed, documented)]
+
+166 steps, 10 failed, 4 blocked, report /Users/jayfarei/Development/duet-pr248/tools/e2e/reports/20261031-105620/index.html
